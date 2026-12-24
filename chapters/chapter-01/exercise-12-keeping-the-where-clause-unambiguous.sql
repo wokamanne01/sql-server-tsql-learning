@@ -2,7 +2,7 @@
 ====================================================
 CHAPTER 01 - GETTING STARTED WITH SELECT
 Exercise 12: Keeping the WHERE Clause Unambiguous
-====================================================
+==================================================== 
 
 Objective:
 Use parentheses to control logical conditions
