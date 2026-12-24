@@ -77,7 +77,6 @@ PROFESSIONAL APPLICATION:
 - Dashboard preparation.
 - Custom classification.
 
-VALIDATION:
-Pending execution in SSMS.
-====================================================
+Validation:
+Successfully executed in SQL Server 2022.
 */
