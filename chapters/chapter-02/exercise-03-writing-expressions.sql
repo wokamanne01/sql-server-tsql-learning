@@ -2,7 +2,7 @@
 ====================================================
 CHAPTER 02 - T-SQL RECIPES
 Exercise 03: Writing Expressions
-====================================================
+==================================================== 
 
 Objective:
 You want to write an expression involving some variables. For example, you wish to concatenate the two address lines from Recipe 2-2.
