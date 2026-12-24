@@ -9,7 +9,7 @@ The chapter focuses on database connections, SELECT queries,
 filtering, sorting, expressions, and result-set exploration.
 
 Each exercise includes documented SQL solutions,
-technical explanations, and practical applications.
+technical explanations, and practical applications. 
 
 ## Objectives
 
