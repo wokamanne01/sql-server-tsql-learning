@@ -1,7 +1,7 @@
 /*
 ====================================================
 CHAPTER 01 - GETTING STARTED WITH SELECT
-Exercise 10: Computing New Columns from Existing Data
+Exercise 10: Computing New Columns from Existing Data 
 ====================================================
 
 Objective:
