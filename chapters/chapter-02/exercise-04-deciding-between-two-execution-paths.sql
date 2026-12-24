@@ -2,7 +2,7 @@
 ====================================================
 CHAPTER 02 - T-SQL RECIPES
 Exercise 04: Deciding Between Two Execution Paths
-====================================================
+==================================================== 
 
 Objective:
 You want control over which of two possible code paths is taken.
