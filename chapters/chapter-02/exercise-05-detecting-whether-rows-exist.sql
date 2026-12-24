@@ -9,7 +9,7 @@ You want to write an IF...THEN...ELSE statement, but you want it based on whethe
 
 Environment:
 SQL Server 2022 Express Edition
-Database: Verify prerequisites for this recipe
+Database: Verify prerequisites for this recipe 
 
 Author: Anne WOKAM
 Status: Pending validation
