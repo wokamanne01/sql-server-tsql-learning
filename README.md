@@ -62,7 +62,7 @@ For each exercise:
 
 ## Author
 
-**Anne Carelle Wokam**
+**Anne Wokam**
 
 Data & Business Intelligence | SQL Server | Data Analytics
 
