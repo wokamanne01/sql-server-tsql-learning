@@ -13,7 +13,7 @@ SQL Server 2022 Express Edition
 Database: AdventureWorks2014
 
 Author: Anne WOKAM
-Status: Pending validation
+Status: Terminé et validé
 ====================================================
 */
 
