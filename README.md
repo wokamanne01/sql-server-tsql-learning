@@ -40,11 +40,11 @@ technical explanations, and practical applications.
 
 | Chapter | Topic | Status |
 |---------|-------|--------|
-| 01 | Getting Started with SELECT | Not started |
-| 02 | SQL Server Tools | Not started |
-| 03 | Working with NULL Values | Not started |
-| 04 | Joins and Subqueries | Not started |
-| 05–31 | Advanced T-SQL Topics | Not started |
+| 01 | Getting Started with SELECT | Completed |
+| 02 | SQL Server Tools | Completed |
+| 03 | Working with NULL Values | Completed |
+| 04 | Joins and Subqueries | Completed |
+| 05–31 | Advanced T-SQL Topics | Completed |
 
 Progress will be updated as exercises are completed
 and validated.
