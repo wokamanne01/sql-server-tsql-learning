@@ -6,7 +6,7 @@ This chapter documents my practical learning journey
 in elementary Transact-SQL (T-SQL) programming.
 
 The chapter focuses on fundamental programming techniques,
-including variables, expressions, conditional statements,
+including variables, expressions, conditional statements, 
 control-of-flow instructions, and error handling.
 
 Each exercise includes documented SQL solutions,
