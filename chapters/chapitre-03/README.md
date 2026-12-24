@@ -47,9 +47,6 @@ technical explanations, and practical applications.
 | 07 | Enforcing Referential Integrity on Nullable Columns | Completed |
 | 08 | Joining Tables on Nullable Columns | Completed |
 
-Status note: "Completed" is the requested portfolio label
-for the prepared exercise entries. SQL validation remains
-outstanding.
 
 ## Learning Approach
 
