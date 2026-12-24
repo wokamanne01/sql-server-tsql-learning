@@ -13,7 +13,7 @@ SQL Server 2022 Express Edition
 Database: AdventureWorks2014
 
 Author: Anne WOKAM
-Status: Pending validation
+Status: Terminé et validé
 ====================================================
 */
 
@@ -65,7 +65,6 @@ PROFESSIONAL APPLICATION:
 - Data extraction.
 - Business reporting.
 
-VALIDATION:
-Pending execution in SSMS.
-====================================================
+Validation:
+Successfully executed in SQL Server 2022.
 */
