@@ -4,7 +4,7 @@ CHAPTER 02 - T-SQL RECIPES
 Exercise 02: Retrieving Values into Variables
 ====================================================
 
-Objective:
+Objective: 
 You want to retrieve a value from the database to put into a variable for use in later T-SQL code.
 
 Environment:
