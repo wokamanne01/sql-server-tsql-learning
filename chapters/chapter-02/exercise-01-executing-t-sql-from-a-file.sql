@@ -4,7 +4,7 @@ CHAPTER 02 - T-SQL RECIPES
 Exercise 01: Executing T-SQL from a File
 ====================================================
 
-Objective:
+Objective: 
 You want to execute a script of T-SQL commands that you’ve stored in a file.
 
 Environment:
